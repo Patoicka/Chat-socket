@@ -15,7 +15,7 @@ import threading
 
 # --- Configuración del servidor ---
 HOST = "0.0.0.0"      # Escucha en todas las interfaces (incluida la de Tailscale)
-PORT = 5000           # Puerto TCP
+PORT = 5050           # Puerto TCP (5000 lo ocupa el AirPlay de macOS)
 ENCODING = "utf-8"    # Codificación de texto
 
 # Lista de clientes conectados. Cada elemento es una tupla (socket, nombre).

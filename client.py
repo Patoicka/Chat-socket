@@ -17,7 +17,7 @@ import sys
 # --- Configuración del cliente ---
 # Cambia esto por la IP de Tailscale (100.x.y.z) del dispositivo servidor.
 SERVER_IP = "100.98.108.54"
-SERVER_PORT = 5000
+SERVER_PORT = 5050
 ENCODING = "utf-8"
 
 
